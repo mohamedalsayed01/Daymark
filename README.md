@@ -2,7 +2,7 @@
 
 **Standalone Offline AI Assistant for Wear OS · مساعد ذكي مستقل يعمل أوفلاين على ساعات Wear OS**
 
-[English Overview](#what-is-daymark) · [الشرح بالعربي](#ما-هو-مشروع-daymark) · [الدليل العربي الكامل (README.ar.md)](README.ar.md) · [Design](docs/DESIGN.md) · [Source review](docs/REFERENCE_REVIEW.md) · [Verification](docs/VERIFICATION.md) · [Files](docs/FILES.md)
+[English Overview](#what-is-daymark) · [الشرح بالعربي](#ما-هو-مشروع-daymark) &lrm;· [الدليل العربي الكامل](README.ar.md) &lrm;· [Design](docs/DESIGN.md) · [Source review](docs/REFERENCE_REVIEW.md) · [Verification](docs/VERIFICATION.md) · [Files](docs/FILES.md)
 
 ---
 
@@ -29,7 +29,7 @@
 
 ## ما هو مشروع Daymark؟
 
-**Daymark** هو **مساعد ذكي مستقل يعمل أوفلاين بالكامل** على ساعات **Wear OS** (أندرويد 11 / API 30 فأحدث، للشاشات الدائرية ومعالجات ARM64 و ARMv7) — يتيح لك طرح الأسئلة والحصول على إجابات مباشرة على الساعة **حتى في وضع الطيران، وبدون الحاجة لموبايل مرافق أو إنترنت أو حساب سحابي**.
+تطبيق **Daymark** هو **مساعد ذكي مستقل يعمل أوفلاين بالكامل** على ساعات **Wear OS** (أندرويد 11 / API 30 فأحدث، للشاشات الدائرية ومعالجات ARM64 و ARMv7) — يتيح لك طرح الأسئلة والحصول على إجابات مباشرة على الساعة **حتى في وضع الطيران، وبدون الحاجة لموبايل مرافق أو إنترنت أو حساب سحابي**.
 
 ### أبرز المميزات
 - **نموذج ذكاء اصطناعي محلي على الساعة (`llama.cpp` عبر JNI):** يشغّل نموذجاً لغوياً صغيراً مباشرة على معالج الساعة مع إعادة استخدام الذاكرة المؤقتة (KV-cache) لتسريع الأسئلة المتتابعة.
