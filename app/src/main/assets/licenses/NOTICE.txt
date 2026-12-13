@@ -1,0 +1,12 @@
+Daymark includes the llama.cpp CPU engine and ggml.
+Upstream: https://github.com/ggml-org/llama.cpp/tree/60130d18f9ac7f42cb4d7f6060b088a45d8f242e
+See llama.txt for the MIT license.
+Daymark skips the source archive's Git lookup when a fixed revision is supplied.
+
+SmolLM2-Instruct models by Hugging Face's Smol Models team
+https://huggingface.co/HuggingFaceTB/SmolLM2-135M-Instruct
+https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct
+GGUF Q4_K_M quantizations by bartowski, distributed as provided.
+Included starter: https://huggingface.co/bartowski/SmolLM2-135M-Instruct-GGUF/tree/09816acd5d99df7be770d85ea30822623dab342c
+Optional download: https://huggingface.co/bartowski/SmolLM2-360M-Instruct-GGUF/tree/7be6f65f1db715fe5dc5a4634c0d459b4eed42ec
+See apache.txt for Apache License 2.0, also used by AndroidX.

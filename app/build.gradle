@@ -1,0 +1,87 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace = 'dev.daymark.watch'
+    compileSdk = 36
+    ndkVersion = '28.2.13676358'
+
+    defaultConfig {
+        applicationId = 'dev.daymark.watch'
+        minSdk = 30
+        targetSdk = 36
+        versionCode = 1
+        versionName = '1.0'
+        testInstrumentationRunner = 'androidx.test.runner.AndroidJUnitRunner'
+        ndk {
+            abiFilters 'armeabi-v7a', 'arm64-v8a', 'x86_64'
+            // Google's Wear OS 3 emulator image uses 32-bit x86.
+            if (providers.gradleProperty('includeWear3Emulator').isPresent()) {
+                abiFilters 'x86'
+            }
+        }
+        externalNativeBuild {
+            cmake {
+                arguments '-DANDROID_STL=c++_static'
+                targets 'daymark'
+            }
+        }
+    }
+    buildTypes {
+        // A non-debuggable local APK. Keep the ordinary release output unsigned for distribution.
+        sideload {
+            initWith release
+            signingConfig = signingConfigs.debug
+            matchingFallbacks = ['release']
+        }
+    }
+    externalNativeBuild {
+        cmake {
+            path = file('src/main/cpp/CMakeLists.txt')
+            version = '3.22.1'
+        }
+    }
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+    sourceSets.main.assets.srcDir(rootProject.file('.deps/assets'))
+    androidResources {
+        noCompress += 'gguf'
+    }
+    lint {
+        abortOnError = true
+    }
+    testOptions {
+        unitTests.all {
+            maxParallelForks = 1
+            maxHeapSize = '512m'
+        }
+    }
+}
+
+def verifyStarter = tasks.register('verifyStarter') {
+    def model = rootProject.file('.deps/assets/SmolLM2-135M-Instruct-Q4_K_M.gguf')
+    inputs.files(model)
+    doLast {
+        if (!model.isFile() || model.length() != 105454432L) {
+            throw new GradleException('Missing or incomplete starter. Run python tools/prepare.py in the project root.')
+        }
+        def sha = java.security.MessageDigest.getInstance('SHA-256')
+        model.eachByte(65536) { bytes, count -> sha.update(bytes, 0, count) }
+        if (sha.digest().encodeHex().toString() != '2e8040ceae7815abe0dcb3540b9995eaa1fa0d2ca9e797d0a635ae4433c68c2d') {
+            throw new GradleException('Starter checksum failed. Run python tools/prepare.py again.')
+        }
+    }
+}
+tasks.named('preBuild').configure { dependsOn verifyStarter }
+
+dependencies {
+    implementation 'androidx.activity:activity:1.10.1'
+    implementation 'androidx.lifecycle:lifecycle-viewmodel:2.8.7'
+    implementation 'androidx.wear:wear:1.4.0'
+    testImplementation 'junit:junit:4.13.2'
+    androidTestImplementation 'androidx.test:runner:1.6.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.2.1'
+}

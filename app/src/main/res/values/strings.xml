@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Daymark</string>
+    <string name="speak">Speak</string>
+    <string name="type">Type a question</string>
+    <string name="tools">Tools and models</string>
+    <string name="tools_title">Quick tools</string>
+    <string name="on_watch">%1$s on watch</string>
+    <string name="small" translatable="false">135M</string>
+    <string name="large" translatable="false">360M</string>
+    <string name="speak_prompt">Ask Daymark</string>
+    <string name="your_question">Your question</string>
+    <string name="edit_question">Edit question</string>
+    <string name="send">Send</string>
+    <string name="stop">Stop</string>
+    <string name="voice_unavailable">Dictation unavailable. Type your question.</string>
+    <string name="no_speech">No speech detected. Try typing.</string>
+    <string name="shorten">Use 240 characters or fewer.</string>
+    <string name="no_text">Enter a question first.</string>
+    <string name="ask_again">Reply</string>
+    <string name="try_again">Try again</string>
+    <string name="read">Read aloud</string>
+    <string name="mute">Stop reading</string>
+    <string name="no_voice">No offline voice.</string>
+    <string name="voice_error">Audio unavailable.</string>
+    <string name="clock_error">Clock unavailable.</string>
+    <string name="open_timer">Open Clock</string>
+    <string name="chat">Conversation</string>
+    <string name="history">History</string>
+    <string name="clear">New chat</string>
+    <string name="clear_title">Clear chat?</string>
+    <string name="clear_detail">This removes all questions and replies from this session.</string>
+    <string name="clear_action">Clear</string>
+    <string name="back">Back</string>
+    <string name="cancel">Cancel</string>
+    <string name="working">Working…</string>
+    <string name="preparing">Preparing…</string>
+    <string name="writing">Thinking…</string>
+    <string name="answer_limit">Reply limit reached</string>
+    <string name="reply_stopped">Reply stopped.</string>
+    <string name="install_stopped">Installation stopped.</string>
+    <string name="model_missing">Model missing or damaged. Repair it in Models.</string>
+    <string name="no_space">Free up storage, then retry.</string>
+    <string name="verify_failed">Model verification failed. Retry the installation.</string>
+    <string name="download_failed">Download failed. Check Wi-Fi and free space, then retry.</string>
+    <string name="remove_failed">Could not remove the model. Try again.</string>
+    <string name="storage_failed">Could not check storage. Free space and retry.</string>
+    <string name="engine_unavailable">Engine unavailable. Reinstall the standard APK with the default CPU setting.</string>
+    <string name="empty_reply">Empty answer. Try rephrasing the question.</string>
+    <string name="input_too_long">Too many tokens. Shorten the question.</string>
+    <string name="timeout">Time limit reached. Try a shorter question.</string>
+    <string name="reply_failed">Could not finish. Try a shorter question or the smaller model.</string>
+    <string name="tool">Quick tool</string>
+    <plurals name="timing">
+        <item quantity="one">%1$d token · %2$.1f s</item>
+        <item quantity="other">%1$d tokens · %2$.1f s</item>
+    </plurals>
+    <string name="battery">Battery</string>
+    <string name="time">Time</string>
+    <string name="date">Date</string>
+    <string name="timer">Timer</string>
+    <string name="convert">Convert</string>
+    <string name="calculate">Calculate</string>
+    <string name="timer_example">Set a timer for 5 minutes</string>
+    <string name="convert_example">5 miles to km</string>
+    <string name="calculate_example">18 × 7</string>
+    <string name="models">Models</string>
+    <string name="active_model">Using %1$s</string>
+    <string name="model_family" translatable="false">SmolLM2</string>
+    <string name="starter_detail">135M · 105 MB\nBuilt in</string>
+    <string name="larger_detail">360M · 271 MB\nSlower</string>
+    <string name="use_starter">Use 135M</string>
+    <string name="use_larger">Use 360M</string>
+    <string name="switch_title">Switch model?</string>
+    <string name="switch_detail">Using %1$s starts a new chat.</string>
+    <string name="get_larger">Get 360M</string>
+    <string name="download">Download</string>
+    <string name="download_title">Get 360M?</string>
+    <string name="download_detail">Download 271 MB from Hugging Face. Use Wi-Fi and keep Daymark open. Switching models starts a new chat.</string>
+    <string name="remove">Remove 360M</string>
+    <string name="remove_title">Remove 360M?</string>
+    <string name="remove_detail">Frees 271 MB. If 360M is active, Daymark switches to 135M and clears this chat.</string>
+    <string name="repair">Repair 360M</string>
+    <string name="removing">Removing…</string>
+    <string name="verifying">Verifying…</string>
+    <string name="downloading">Installing…</string>
+    <string name="progress">%1$d%%</string>
+    <string name="about">About</string>
+    <string name="about_model">SmolLM2 runs on this watch. It works best in English and can make mistakes.</string>
+    <string name="about_storage">Daymark keeps up to four exchanges in memory. Starting a new chat or closing the app clears them.</string>
+    <string name="about_privacy">Only the optional model download needs internet. System dictation, keyboard and speech services have their own privacy settings.</string>
+    <string name="about_tools">Try “1 ÷ 3”, “5 miles to km”, “32 F to C”, or “timer 3 min”. Timers need a tap to open Clock.</string>
+    <string name="credits">SmolLM2 by Hugging Face. GGUF by bartowski. Built with llama.cpp and AndroidX.</string>
+</resources>

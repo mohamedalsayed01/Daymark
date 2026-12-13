@@ -1,0 +1,14 @@
+/.deps/
+/.work/
+/.gradle/
+/.idea/
+/local.properties
+**/build/
+**/.cxx/
+**/.externalNativeBuild/
+**/__pycache__/
+*.iml
+*.keystore
+*.jks
+*.gguf
+graphify-out/
